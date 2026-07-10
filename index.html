@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>❤️ Te quiero mucho ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+
+body{
+
+height:100vh;
+
+background:
+radial-gradient(circle,#4d0000,#180000,#000);
+
+overflow:hidden;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+font-family:Poppins,sans-serif;
+
+}
+
+
+/* BANDERA */
+
+.bandera{
+
+position:absolute;
+
+top:20px;
+
+right:20px;
+
+width:80px;
+
+border-radius:8px;
+
+box-shadow:0 0 15px white;
+
+}
+
+
+
+/* CORAZON */
+
+.corazon{
+
+font-size:160px;
+
+cursor:pointer;
+
+color:#ff003c;
+
+text-shadow:
+
+0 0 20px red,
+
+0 0 50px crimson;
+
+animation:latido 1s infinite;
+
+transition:1s;
+
+z-index:5;
+
+}
+
+
+.corazon:hover{
+
+transform:scale(1.15);
+
+}
+
+
+.abrir{
+
+animation:explotar 1s forwards;
+
+}
+
+
+
+/* MENSAJE */
+
+
+.contenido{
+
+display:none;
+
+text-align:center;
+
+animation:aparecer 1.5s;
+
+z-index:10;
+
+}
+
+
+h1{
+
+font-family:'Cormorant Garamond',serif;
+
+font-size:75px;
+
+color:#ff5577;
+
+letter-spacing:3px;
+
+text-shadow:
+
+0 0 10px white,
+
+0 0 30px red;
+
+}
+
+
+
+/* FOTOS */
+
+
+.foto{
+
+position:absolute;
+
+width:140px;
+
+height:140px;
+
+object-fit:cover;
+
+border:5px solid white;
+
+border-radius:20px;
+
+box-shadow:
+
+0 0 20px white,
+
+0 0 30px red;
+
+}
+
+
+.f1{
+
+top:60px;
+
+left:50px;
+
+}
+
+
+.f2{
+
+top:60px;
+
+right:50px;
+
+}
+
+
+.f3{
+
+bottom:50px;
+
+left:120px;
+
+}
+
+
+.f4{
+
+bottom:50px;
+
+right:120px;
+
+}
+
+
+
+/* TREBOLES */
+
+
+.trebol{
+
+position:absolute;
+
+font-size:45px;
+
+filter:drop-shadow(0 0 8px green);
+
+}
+
+
+.t1{top:20%;left:20%;}
+.t2{top:30%;right:25%;}
+.t3{bottom:20%;left:25%;}
+.t4{bottom:25%;right:20%;}
+.t5{top:50%;left:10%;}
+
+
+
+/* CORAZONES PEQUEÑOS */
+
+
+.mini{
+
+position:absolute;
+
+font-size:25px;
+
+color:#ff3355;
+
+}
+
+
+.c1{top:40%;left:35%;}
+.c2{bottom:35%;right:35%;}
+.c3{top:25%;right:40%;}
+
+
+
+@keyframes latido{
+
+50%{
+
+transform:scale(1.15);
+
+}
+
+}
+
+
+@keyframes explotar{
+
+0%{
+
+transform:scale(1);
+
+}
+
+50%{
+
+transform:scale(1.5);
+
+opacity:.5;
+
+}
+
+100%{
+
+transform:scale(0);
+
+opacity:0;
+
+}
+
+}
+
+
+@keyframes aparecer{
+
+from{
+
+opacity:0;
+
+transform:scale(.5);
+
+}
+
+to{
+
+opacity:1;
+
+transform:scale(1);
+
+}
+
+}
+
+
+</style>
+
+</head>
+
+
+
+<body>
+
+
+<img class="bandera"
+src="https://upload.wikimedia.org/wikipedia/commons/c/cf/Flag_of_Peru.svg">
+
+
+
+<div class="trebol t1">🍀</div>
+<div class="trebol t2">🍀</div>
+<div class="trebol t3">🍀</div>
+<div class="trebol t4">🍀</div>
+<div class="trebol t5">🍀</div>
+
+
+
+<div class="mini c1">❤️❤️</div>
+<div class="mini c2">❤️❤️</div>
+<div class="mini c3">❤️❤️</div>
+
+
+
+<div id="inicio">
+
+<div class="corazon" onclick="abrir()">
+❤️
+</div>
+
+</div>
+
+
+
+<div class="contenido" id="contenido">
+
+
+<img class="foto f1" src="imagen.jpg">
+
+<img class="foto f2" src="imagen (2).jpg">
+
+<img class="foto f3" src="imagen (3).jpg">
+
+<img class="foto f4" src="imagen (4).jpg">
+
+
+<h1>
+TE QUIERO MUCHO &lt;3
+</h1>
+
+
+</div>
+
+
+
+<script>
+
+
+function abrir(){
+
+
+let corazon=document.querySelector(".corazon");
+
+
+corazon.classList.add("abrir");
+
+
+setTimeout(()=>{
+
+
+document.getElementById("inicio").style.display="none";
+
+
+document.getElementById("contenido").style.display="block";
+
+
+},900);
+
+
+}
+
+
+</script>
+
+
+
+</body>
+
+</html>
